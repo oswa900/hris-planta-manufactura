@@ -1,0 +1,115 @@
+﻿origen,num_empleado,campo,valor_original,valor_nuevo,regla,severidad,accion
+empleados,1924,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2268,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2367,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2466,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2540,curp,FOVK830706HGTLRV34,Se conserva el 2300,Persona duplicada: misma CURP con dos números activos,Crítico,Requiere revisión (se excluye de la carga al HRIS)
+empleados,2541,curp,CUCL970305MQTRHT52,Se conserva el 2045,Persona duplicada: misma CURP con dos números activos,Crítico,Requiere revisión (se excluye de la carga al HRIS)
+empleados,2542,curp,MECN910208MGTNRR81,Se conserva el 2401,Persona duplicada: misma CURP con dos números activos,Crítico,Requiere revisión (se excluye de la carga al HRIS)
+empleados,1923,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2046,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2143,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2256,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2399,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2488,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2517,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2528,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,1854,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,1965,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2158,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2209,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2214,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2358,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,1877,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,1938,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2179,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2290,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2391,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2395,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,1498,curp,AUHA7G0929MGTGRR77,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1699,curp,OIJC830314HDFRMRT5,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1766,curp,VECL900723HMCLDS67,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1832,curp,COGE930201HQTNTM3,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1835,curp,PEFA8006G6HVZRLL75,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1976,curp,REPE9U0925HQTSRM05,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1983,curp,RILR940M18MQTSNS10,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1999,curp,MAGRA10817HQTRNLP2,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2059,curp,JUMCI61025MQTRRL94,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2169,curp,HEVI9A0514HGTRRV66,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2188,curp,MAMG891118MQTRDD40,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2195,curp,AASK950106MHGLNR1,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2200,curp,HERS89112UMQTRDL75,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2203,curp,GUSP860427MGTTLL6,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2250,curp,ROMD840303MGTJRN0,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2359,curp,MEMO020326HQTNXSZ,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2398,curp,AUMH9802S8HHGGRC79,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2404,curp,NIRB070424QSPVMRJ1,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2419,curp,MERJ950513HMNTSN02,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2462,curp,CARM820912MDFSJR97,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2503,curp,RERV880115MGRYMR95,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2515,curp,REOA07050HHSPYRRC0,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1981,fecha_nacimiento,1972-11-20,2072-11-20,Fecha de nacimiento distinta a la de la CURP,Alto,Requiere revisión
+empleados,2076,jefe_directo,1830.0,,Jefe directo dado de baja (organigrama desactualizado),Alto,Requiere revisión
+empleados,2079,jefe_directo,1573.0,,Jefe directo dado de baja (organigrama desactualizado),Alto,Requiere revisión
+empleados,2174,jefe_directo,1830.0,,Jefe directo dado de baja (organigrama desactualizado),Alto,Requiere revisión
+empleados,1809,jefe_directo,97989.0,,Jefe directo inexistente,Alto,Requiere revisión
+empleados,2424,jefe_directo,91539.0,,Jefe directo inexistente,Alto,Requiere revisión
+empleados,1810,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,1913,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,1975,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2070,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2105,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2299,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2302,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2406,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,1672,nss,08199224585,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1938,nss,11987717161,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1970,nss,82197709856,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1981,nss,21947226397,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2050,nss,01038169566,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2097,nss,07210194356,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2102,nss,08119120458,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2167,nss,35206931860,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2215,nss,12210044258,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2286,nss,82169735557,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2309,nss,35109864719,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2360,nss,07057609220,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2412,nss,21149204970,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2422,nss,07969457947,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2441,nss,82250627395,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2447,nss,21234150878,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2468,nss,01169412295,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2471,nss,47099066782,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2535,nss,01190177445,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1556,rfc,LUGO830X05PM1,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2041,rfc,VAMM94051KX66,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2155,rfc,REJL9M0417EB9,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2159,rfc,CUO8940217ZA8,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2241,rfc,SAOG0607T3J68,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2310,rfc,ROVR8T0328E13,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2471,rfc,IAJJ901A30P11,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2493,rfc,COJA9208B6EF7,,RFC con formato inválido,Alto,Requiere revisión
+empleados,1379,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,1496,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2012,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2111,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2196,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2204,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2213,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2258,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2280,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2290,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2328,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2404,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2462,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2499,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2509,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,1580,rfc,RXRG880525N25,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2098,rfc,CAMP950731LD0,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2105,rfc,AOOG970807NC1,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2281,rfc,RIGB9285189C0,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2340,rfc,ABCG891126T27,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2383,rfc,MEPJ040985KU4,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2059,sexo,,,Sexo faltante y sin CURP válida para deducirlo,Medio,Requiere revisión
+empleados,2391,sexo,,,Sexo faltante y sin CURP válida para deducirlo,Medio,Requiere revisión
+empleados,1057,area,,,Área faltante,Bajo,Requiere revisión

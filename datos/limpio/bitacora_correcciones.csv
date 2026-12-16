@@ -1,0 +1,317 @@
+﻿origen,num_empleado,campo,valor_original,valor_nuevo,regla,severidad,accion
+empleados,1924,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2268,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2367,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2466,estatus,Activo,,Baja no aplicada: tiene fecha de baja pero sigue activo (riesgo de pago indebido),Crítico,Requiere revisión
+empleados,2540,curp,FOVK830706HGTLRV34,Se conserva el 2300,Persona duplicada: misma CURP con dos números activos,Crítico,Requiere revisión (se excluye de la carga al HRIS)
+empleados,2541,curp,CUCL970305MQTRHT52,Se conserva el 2045,Persona duplicada: misma CURP con dos números activos,Crítico,Requiere revisión (se excluye de la carga al HRIS)
+empleados,2542,curp,MECN910208MGTNRR81,Se conserva el 2401,Persona duplicada: misma CURP con dos números activos,Crítico,Requiere revisión (se excluye de la carga al HRIS)
+empleados,1923,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2046,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2143,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2256,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2399,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2488,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2517,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,2528,salario_diario,278.8,,Salario por debajo del mínimo general 2026 ($315.04; art. 90 LFT),Crítico,Requiere revisión
+empleados,1854,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,1965,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2158,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2209,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2214,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,2358,fecha_baja,,,Baja sin fecha de baja,Alto,Requiere revisión
+empleados,1877,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,1938,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2179,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2290,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2391,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,2395,curp,,,CURP faltante,Alto,Requiere revisión
+empleados,1498,curp,AUHA7G0929MGTGRR77,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1699,curp,OIJC830314HDFRMRT5,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1766,curp,VECL900723HMCLDS67,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1832,curp,COGE930201HQTNTM3,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1835,curp,PEFA8006G6HVZRLL75,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1976,curp,REPE9U0925HQTSRM05,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1983,curp,RILR940M18MQTSNS10,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1999,curp,MAGRA10817HQTRNLP2,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2059,curp,JUMCI61025MQTRRL94,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2169,curp,HEVI9A0514HGTRRV66,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2188,curp,MAMG891118MQTRDD40,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2195,curp,AASK950106MHGLNR1,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2200,curp,HERS89112UMQTRDL75,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2203,curp,GUSP860427MGTTLL6,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2250,curp,ROMD840303MGTJRN0,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2359,curp,MEMO020326HQTNXSZ,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2398,curp,AUMH9802S8HHGGRC79,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2404,curp,NIRB070424QSPVMRJ1,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2419,curp,MERJ950513HMNTSN02,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2462,curp,CARM820912MDFSJR97,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2503,curp,RERV880115MGRYMR95,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,2515,curp,REOA07050HHSPYRRC0,,CURP inválida (estructura o dígito verificador),Alto,Requiere revisión
+empleados,1996,fecha_baja,2022-06-20,2024-10-24,Fecha de baja anterior al ingreso (fechas invertidas),Alto,Corregido (fechas intercambiadas); confirmar con el expediente
+empleados,2196,fecha_baja,2024-01-29,2025-07-28,Fecha de baja anterior al ingreso (fechas invertidas),Alto,Corregido (fechas intercambiadas); confirmar con el expediente
+empleados,2345,fecha_baja,2025-04-14,2025-07-12,Fecha de baja anterior al ingreso (fechas invertidas),Alto,Corregido (fechas intercambiadas); confirmar con el expediente
+empleados,1981,fecha_nacimiento,1972-11-20,2072-11-20,Fecha de nacimiento distinta a la de la CURP,Alto,Requiere revisión
+empleados,2076,jefe_directo,1830.0,,Jefe directo dado de baja (organigrama desactualizado),Alto,Requiere revisión
+empleados,2079,jefe_directo,1573.0,,Jefe directo dado de baja (organigrama desactualizado),Alto,Requiere revisión
+empleados,2174,jefe_directo,1830.0,,Jefe directo dado de baja (organigrama desactualizado),Alto,Requiere revisión
+empleados,1809,jefe_directo,97989.0,,Jefe directo inexistente,Alto,Requiere revisión
+empleados,2424,jefe_directo,91539.0,,Jefe directo inexistente,Alto,Requiere revisión
+empleados,1810,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,1913,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,1975,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2070,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2105,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2299,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2302,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,2406,nss,,,NSS faltante (no se puede dar de alta en el IMSS),Alto,Requiere revisión
+empleados,1672,nss,08199224585,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1938,nss,11987717161,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1970,nss,82197709856,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1981,nss,21947226397,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2050,nss,01038169566,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2097,nss,07210194356,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2102,nss,08119120458,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2167,nss,35206931860,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2215,nss,12210044258,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2286,nss,82169735557,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2309,nss,35109864719,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2360,nss,07057609220,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2412,nss,21149204970,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2422,nss,07969457947,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2441,nss,82250627395,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2447,nss,21234150878,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2468,nss,01169412295,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2471,nss,47099066782,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,2535,nss,01190177445,,NSS inválido (dígito verificador),Alto,Requiere revisión
+empleados,1556,rfc,LUGO830X05PM1,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2041,rfc,VAMM94051KX66,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2155,rfc,REJL9M0417EB9,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2159,rfc,CUO8940217ZA8,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2241,rfc,SAOG0607T3J68,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2310,rfc,ROVR8T0328E13,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2471,rfc,IAJJ901A30P11,,RFC con formato inválido,Alto,Requiere revisión
+empleados,2493,rfc,COJA9208B6EF7,,RFC con formato inválido,Alto,Requiere revisión
+empleados,1379,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,1496,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2012,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2111,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2196,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2204,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2213,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2258,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2280,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2290,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2328,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2404,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2462,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2499,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,2509,rfc,,,RFC faltante (no se puede timbrar la nómina),Alto,Requiere revisión
+empleados,1580,rfc,RXRG880525N25,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2098,rfc,CAMP950731LD0,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2105,rfc,AOOG970807NC1,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2281,rfc,RIGB9285189C0,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2340,rfc,ABCG891126T27,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,2383,rfc,MEPJ040985KU4,,RFC no coincide con la CURP (primeros 10 caracteres),Alto,Requiere revisión
+empleados,1051,nss,3886826076,03886826076,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1212,nss,5028201357,05028201357,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1214,nss,3119274094,03119274094,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1228,nss,1048679797,01048679797,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1261,nss,8048359890,08048359890,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1379,nss,7967898383,07967898383,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1425,nss,1007964131,01007964131,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1446,nss,3169670258,03169670258,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1482,nss,7896965188,07896965188,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1491,nss,3048380483,03048380483,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1574,nss,8149561501,08149561501,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1592,nss,3967844931,03967844931,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1605,nss,3159427834,03159427834,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1643,nss,3967487954,03967487954,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1654,nss,1977658176,01977658176,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1699,nss,1058384890,01058384890,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1702,nss,3068803034,03068803034,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1722,nss,1957484437,01957484437,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1725,nss,7068881296,07068881296,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1755,nss,1058329606,01058329606,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1807,nss,8200041948,08200041948,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1809,nss,7139118124,07139118124,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1852,nss,3179660117,03179660117,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1865,nss,5159383651,05159383651,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1875,nss,1008080564,01008080564,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1877,nss,7917339827,07917339827,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1892,nss,8068770240,08068770240,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1918,nss,1068418647,01068418647,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1920,nss,3028291676,03028291676,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1929,nss,7058528030,07058528030,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1941,nss,7078984841,07078984841,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1949,nss,7947316027,07947316027,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1950,nss,8038100221,08038100221,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1953,nss,1209961042,01209961042,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1957,nss,5169625810,05169625810,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1960,nss,8028212762,08028212762,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1965,nss,1018381119,01018381119,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1980,nss,7199791521,07199791521,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1985,nss,8078845602,08078845602,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1988,nss,5189971640,05189971640,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,1994,nss,3109038772,03109038772,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2006,nss,1240409977,01240409977,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2010,nss,8068744229,08068744229,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2024,nss,7068613269,07068613269,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2025,nss,3058644968,03058644968,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2028,nss,8078537837,08078537837,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2042,nss,1038228399,01038228399,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2045,nss,8159714867,08159714867,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2059,nss,7078633349,07078633349,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2080,nss,7139247311,07139247311,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2095,nss,1149570507,01149570507,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2124,nss,3988012732,03988012732,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2135,nss,5230258344,05230258344,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2136,nss,8230281571,08230281571,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2143,nss,8209854887,08209854887,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2146,nss,5220125354,05220125354,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2148,nss,8240462856,08240462856,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2149,nss,7189616373,07189616373,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2159,nss,1149432534,01149432534,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2166,nss,7219921074,07219921074,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2171,nss,3099086245,03099086245,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2172,nss,8048578804,08048578804,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2179,nss,1058314350,01058314350,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2181,nss,3220284511,03220284511,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2183,nss,3108890264,03108890264,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2184,nss,3058579891,03058579891,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2187,nss,1099080606,01099080606,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2189,nss,1230327627,01230327627,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2190,nss,8129430792,08129430792,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2207,nss,5088846828,05088846828,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2213,nss,8058458970,08058458970,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2222,nss,1108962067,01108962067,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2227,nss,3240554513,03240554513,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2236,nss,3098872017,03098872017,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2239,nss,5230190935,05230190935,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2242,nss,3159399207,03159399207,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2246,nss,5139110521,05139110521,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2249,nss,5220464308,05220464308,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2258,nss,8118957722,08118957722,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2262,nss,7078524142,07078524142,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2265,nss,1028359154,01028359154,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2267,nss,5189818601,05189818601,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2272,nss,7250378390,07250378390,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2274,nss,5250690483,05250690483,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2281,nss,8149202874,08149202874,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2282,nss,5200163987,05200163987,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2285,nss,5139375041,05139375041,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2293,nss,1210156178,01210156178,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2300,nss,5038350863,05038350863,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2301,nss,8230155908,08230155908,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2303,nss,5119299476,05119299476,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2304,nss,7189616373,07189616373,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2305,nss,5240569425,05240569425,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2308,nss,3159323793,03159323793,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2312,nss,7129381682,07129381682,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2316,nss,3210330720,03210330720,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2319,nss,3947644369,03947644369,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2322,nss,8088774685,08088774685,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2326,nss,7078648487,07078648487,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2334,nss,3149232062,03149232062,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2335,nss,8957643979,08957643979,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2339,nss,3240488589,03240488589,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2340,nss,8118957722,08118957722,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2341,nss,7078705501,07078705501,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2342,nss,5028327731,05028327731,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2344,nss,8189870325,08189870325,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2345,nss,5139316011,05139316011,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2347,nss,3179671718,03179671718,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2354,nss,1988001911,01988001911,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2362,nss,5209909729,05209909729,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2368,nss,8159459703,08159459703,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2370,nss,5109000926,05109000926,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2381,nss,8220007218,08220007218,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2385,nss,8088747756,08088747756,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2386,nss,3139280618,03139280618,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2399,nss,5250493896,05250493896,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2400,nss,5109043710,05109043710,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2404,nss,8280747471,08280747471,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2405,nss,8270653713,08270653713,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2407,nss,3169523234,03169523234,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2409,nss,7007939122,07007939122,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2416,nss,1028434684,01028434684,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2418,nss,5048697972,05048697972,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2426,nss,1179630460,01179630460,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2427,nss,3139525947,03139525947,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2437,nss,5068538312,05068538312,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2443,nss,7159550149,07159550149,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2444,nss,1210384861,01210384861,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2449,nss,1180054635,01180054635,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2451,nss,5987937165,05987937165,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2456,nss,7119272511,07119272511,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2459,nss,3998021921,03998021921,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2461,nss,3250740952,03250740952,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2470,nss,1179660988,01179660988,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2473,nss,5210010707,05210010707,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2475,nss,5098818379,05098818379,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2477,nss,3977989676,03977989676,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2479,nss,1250559570,01250559570,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2480,nss,5169742318,05169742318,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2481,nss,7149379161,07149379161,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2485,nss,8108890727,08108890727,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2490,nss,3119334229,03119334229,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2491,nss,1038228399,01038228399,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2499,nss,3058615224,03058615224,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2506,nss,1088667017,01088667017,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2507,nss,5149492406,05149492406,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2510,nss,3068786601,03068786601,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2514,nss,8230285861,08230285861,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2515,nss,8270784468,08270784468,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2519,nss,3199876602,03199876602,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2520,nss,8210175389,08210175389,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2521,nss,5220464308,05220464308,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2522,nss,1008106377,01008106377,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2529,nss,3098872017,03098872017,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2531,nss,1179703465,01179703465,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2538,nss,3230259594,03230259594,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2540,nss,5038350863,05038350863,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2541,nss,8159714867,08159714867,NSS sin cero inicial (Excel lo guardó como número),Medio,Corregido automáticamente
+empleados,2053,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2164,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2220,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2234,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2342,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2378,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2456,sexo,M,H,Sexo capturado no coincide con la CURP,Medio,Corregido con la CURP
+empleados,2059,sexo,,,Sexo faltante y sin CURP válida para deducirlo,Medio,Requiere revisión
+empleados,2391,sexo,,,Sexo faltante y sin CURP válida para deducirlo,Medio,Requiere revisión
+empleados,2113,turno,,Primero,Turno faltante,Medio,Completado con el turno del supervisor
+empleados,2400,turno,,Primero,Turno faltante,Medio,Completado con el turno del supervisor
+empleados,2504,turno,,Segundo,Turno faltante,Medio,Completado con el turno del supervisor
+empleados,2534,turno,,Segundo,Turno faltante,Medio,Completado con el turno del supervisor
+empleados,1963,registro,,,Renglón duplicado exacto,Bajo,Eliminado
+empleados,2145,registro,,,Renglón duplicado exacto,Bajo,Eliminado
+empleados,2301,registro,,,Renglón duplicado exacto,Bajo,Eliminado
+empleados,2423,registro,,,Renglón duplicado exacto,Bajo,Eliminado
+empleados,1538,sexo,,M,Sexo faltante,Bajo,Completado con la CURP
+empleados,1654,sexo,,H,Sexo faltante,Bajo,Completado con la CURP
+empleados,2237,sexo,,M,Sexo faltante,Bajo,Completado con la CURP
+empleados,2264,sexo,,M,Sexo faltante,Bajo,Completado con la CURP
+empleados,2347,sexo,,H,Sexo faltante,Bajo,Completado con la CURP
+empleados,2436,sexo,,M,Sexo faltante,Bajo,Completado con la CURP
+empleados,1057,area,,,Área faltante,Bajo,Requiere revisión
+empleados,2188,area,,Ensamble,Área faltante,Bajo,Completado con el área del jefe
+empleados,2318,area,,Extrusión,Área faltante,Bajo,Completado con el área del jefe
+empleados,2535,area,,Extrusión,Área faltante,Bajo,Completado con el área del jefe
+empleados,2264,curp,MACK970419MQTRNR09,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2283,curp,RIDD910318MGTSMN95,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2304,curp,TOCJ960421HQTRRN63,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2307,curp,NIFO901125HQTVLM72,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2330,curp,OEMS900118MGRRRL47,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2340,curp,AACG891126HGTLNR11,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2413,curp,MOAD020514MHGRLNO3,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2441,curp,OEVG060813HGTRZRI5,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2454,curp,MECI830817HQTNNV54,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2458,curp,FOOG970807MGTLLB15,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2460,curp,PESA741121HQTRNL66,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2483,curp,RIME880809HGTVXM53,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2491,curp,CADA820807MQTSMR63,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2521,curp,IAGA040615MGTBZNK1,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2524,curp,RERG880524MVZSMD39,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2529,curp,VARI880214HMCZSV82,,"Recontratación (misma persona, número nuevo)",Info,Sin acción
+empleados,2530,curp,RORM000826MDFDMRD1,,"Recontratación (misma persona, número nuevo)",Info,Sin acción

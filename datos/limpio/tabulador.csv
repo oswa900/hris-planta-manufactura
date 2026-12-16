@@ -1,0 +1,25 @@
+﻿puesto,nivel,tipo_personal,salario_min,salario_medio,salario_max
+Almacenista,N1,Sindicalizado,340,385,430
+Operador de producción,N1,Sindicalizado,330,380,430
+Inspector de calidad,N2,Sindicalizado,410,465,520
+Montacarguista,N2,Sindicalizado,390,435,480
+Operador especializado,N2,Sindicalizado,420,480,540
+Auxiliar de recursos humanos,N3,Confianza,450,525,600
+Técnico de mantenimiento,N3,Sindicalizado,540,650,760
+Analista contable,N4,Confianza,650,775,900
+Analista de nómina,N4,Confianza,650,775,900
+Analista de recursos humanos,N4,Confianza,600,725,850
+Comprador,N4,Confianza,650,785,920
+Planeador de producción,N4,Confianza,700,825,950
+Supervisor de producción,N4,Confianza,780,915,1050
+Coordinador de seguridad e higiene,N5,Confianza,900,1075,1250
+Ingeniero de calidad,N5,Confianza,950,1150,1350
+Ingeniero de procesos,N5,Confianza,950,1150,1350
+Gerente de calidad,N6,Confianza,1800,2200,2600
+Gerente de finanzas,N6,Confianza,1800,2200,2600
+Gerente de ingeniería,N6,Confianza,1800,2200,2600
+Gerente de logística,N6,Confianza,1800,2200,2600
+Gerente de mantenimiento,N6,Confianza,1800,2200,2600
+Gerente de producción,N6,Confianza,1800,2200,2600
+Gerente de recursos humanos,N6,Confianza,1800,2200,2600
+Gerente de planta,N7,Confianza,3200,3750,4300

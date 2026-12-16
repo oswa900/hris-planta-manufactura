@@ -1,0 +1,11 @@
+id,manager_id/id
+dep_almacen_y_logistica,emp_1755
+dep_calidad,emp_1893
+dep_compras,emp_1855
+dep_direccion,emp_1474
+dep_finanzas,emp_1855
+dep_ingenieria,emp_1907
+dep_mantenimiento,emp_1496
+dep_produccion,emp_1057
+dep_recursos_humanos,emp_1628
+dep_seguridad_e_higiene,emp_1832
